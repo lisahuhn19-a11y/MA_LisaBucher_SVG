@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG mit JavaScript generieren</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #ead0e6;
+        }
+        h1 {
+            color: #620043;
+        }
+        #svg-container {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Schnittmuster</h1>
+    <label for="Nacken-Taille hinten">Nacken-Taille hinten</label>
+    <input type="number" id="Nacken-Taille hinten">
+
+    <label for="Schulter-Taille hinten">Schulter-Taille hinten</label>
+    <input type="number" id="Schulter-Taille hinten">
+
+    <label for="Nacken-Taille vorne">Nacken-Taille vorne</label>
+    <input type="number" id="Nacken-Taille vorne">
+
+    <label for="Schulter-Taille vorne">Schulter-Taille vorne</label>
+    <input type="number" id="Schulter-Taille vorne">
+
+    <label for="Brust-Taille">Brust-Taille</label>
+    <input type="number" id="Brust-Taille">
+
+    <label for="Brust-Brust">Brust-Brust</label>
+    <input type="number" id="Brust-Brust">
+
+    <label for="Brustumfang">Brustumfang</label>
+    <input type="number" id="Brustumfang">
+
+    <label for="Taillenumfang">Taillenumfang</label>
+    <input type="number" id="Taillenumfang">
+
+    <label for="Schulterbreite">Schulterbreite</label>
+    <input type="number" id="Schulterbreite">
+
+    <label for="Schulternaht">Schulternaht</label>
+    <input type="number" id="Schulternaht">
+
+    <label for="Schulterwinkel">Schulterwinkel</label>
+    <input type="number" id="Schulterwinkel">
+    
+    <div id="svg-container"></div>
+
+    <script src="path.js"></script>
+</body>
+</html>
